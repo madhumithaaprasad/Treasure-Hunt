@@ -33,5 +33,17 @@ Treasure Hunters is a 2D game developed using Godot. Players take on the role of
 ## Note
 This project represents the basic functionalities of a 2D Godot game and does not include a database.
 
+## Project by:
+
+Madhumithaa P - RA2211003040068 - CSE IV A
+Yeshaswi Prakash - RA2211003040004 - CSE IV A
+
+<img width="1148" height="682" alt="image" src="https://github.com/user-attachments/assets/0d083cbd-723d-499d-956c-2793e9ccf465" />
+<img width="1154" height="671" alt="image" src="https://github.com/user-attachments/assets/a26d6103-2316-4b98-93aa-42281d5c2092" />
+<img width="1148" height="649" alt="image" src="https://github.com/user-attachments/assets/37f9e29f-bd58-4c11-a0a3-477747632ec4" />
+
+
+
+
 
 
