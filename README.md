@@ -13,7 +13,7 @@ Treasure Hunters is a 2D game developed using Godot. Players take on the role of
 
 1. **Clone the Repository:**
    ```sh
-   git clone https://github.com/KieuHuynhne/Treasure-Hunters-Godot-Game-Basic.git
+   git clone https://github.com/madhumithaaprasad/Treasure-Hunt.git
    
 2. **Open Godot:**
     Ensure you have Godot version 4.2.2 installed.
